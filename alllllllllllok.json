@@ -1,6 +1,6 @@
 {
-  "Maintenance": false,
-  "ForceUpdate": true,
+  "Maintenance": true,
+  "ForceUpdate": false,
   "LatestVersion": "1.0",
   "UpdateUrl": "https://t.me/black_fox_dev/update.apk",
   "TrialMode": false,
