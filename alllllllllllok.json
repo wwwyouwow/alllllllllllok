@@ -1,6 +1,6 @@
 {
-  "Maintenance": false,
-  "ForceUpdate": false,
+  "Maintenance": true,
+  "ForceUpdate": true,
   "LatestVersion": "3.0",
   "UpdateUrl": "https://t.me/black_fox_dev/update.apk",
   "TrialMode": false,
@@ -12,7 +12,7 @@
       "username": "محمد شه بخش",
       "ID": "1e676b4a583054ed",
       "Expiry": "31/12/2026",
-      "Banned": true
+      "Banned": false
     },
     {
       "username": "BANNED_USER",
