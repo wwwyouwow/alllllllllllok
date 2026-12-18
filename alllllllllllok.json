@@ -1,17 +1,17 @@
 {
   "config": {
     "maintenance": false,
-    "silentCheck": false,
+    "silentCheck": true,
     "timezone": "Asia/iran",
-    "broadcastEnabled": true,
-    "broadcastMessage": "V2rayVPN",
+    "broadcastEnabled": false,
+    "broadcastMessage": "🌄 Morning good",
     "adminUrl": "https://t.me/grassmohammad",
     "tgBotToken": "9290370367:AAG3srW5aFC0kG2X_5oNm4TgFLVc-x0EPbE",
     "tgChatId": "8190327265"
   },
   "security": {
     "packageName": "com.dpmods",
-    "killOnMismatch": false
+    "killOnMismatch": true
   },
   "ui": {
     "title": "رمز عبور(1234)",
@@ -31,7 +31,7 @@
   },
   "theme": {
     "useCustom": true,
-    "background": "#e1272727",
+    "background": "#ca272727",
     "accent": "#ff00c948",
     "text": "#ffffff",
     "subText": "#aaaaaa"
@@ -115,14 +115,14 @@
       "toast": "🔐🕙"
     },
     "1234": {
-      "type": "date",
+      "type": "everytime",
       "interval": "3000000d",
-      "notify": false,
+      "notify": true,
       "value": "2047-05-01",
       "toast": "🪪ID",
       "devices": [
         "1e676b4a583054ed",
-        "TESTER_DEVICE_2"
+        "332dcbb5e12a3c86"
       ]
     },
     "ADMIN_ACCESS": {
