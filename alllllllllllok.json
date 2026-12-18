@@ -1,7 +1,7 @@
 {
-  "Maintenance": true,
+  "Maintenance": false,
   "ForceUpdate": true,
-  "LatestVersion": "3.0",
+  "LatestVersion": "1.0",
   "UpdateUrl": "https://t.me/black_fox_dev/update.apk",
   "TrialMode": false,
   "TrialExpiry": "31/12/2026 11:59 PM",
