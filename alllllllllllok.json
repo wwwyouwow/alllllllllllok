@@ -31,7 +31,7 @@
   },
   "theme": {
     "useCustom": true,
-    "background": "#ca272727",
+    "background": "#ff272727",
     "accent": "#ff00c948",
     "text": "#ffffff",
     "subText": "#aaaaaa"
