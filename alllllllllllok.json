@@ -1,10 +1,10 @@
 {
-  "Maintenance": true,
+  "Maintenance": false,
   "ForceUpdate": false,
   "LatestVersion": "1.0",
   "UpdateUrl": "https://t.me/black_fox_dev/update.apk",
-  "TrialMode": false,
-  "TrialExpiry": "31/12/2026 11:59 PM",
+  "TrialMode": true,
+  "TrialExpiry": "31/12/2027 11:59 PM",
   "AdminUrl": "https://t.me/akash_black_fox",
   "Marquee": "wwww.google.com",
   "Users": [
