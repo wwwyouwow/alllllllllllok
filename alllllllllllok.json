@@ -117,7 +117,7 @@
     "1234": {
       "type": "date",
       "interval": "3000000d",
-      "notify": true,
+      "notify": false,
       "value": "2047-05-01",
       "toast": "🪪ID",
       "devices": [
