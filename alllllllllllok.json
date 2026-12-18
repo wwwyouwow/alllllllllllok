@@ -1,24 +1,151 @@
 {
-  "Maintenance": false,
-  "ForceUpdate": false,
-  "LatestVersion": "1.0",
-  "UpdateUrl": "https://t.me/black_fox_dev/update.apk",
-  "TrialMode": true,
-  "TrialExpiry": "31/12/2027 11:59 PM",
-  "AdminUrl": "https://t.me/akash_black_fox",
-  "Marquee": "wwww.google.com",
-  "Users": [
-    {
-      "username": "محمد شه بخش",
-      "ID": "",
-      "Expiry": "31/12/2026",
-      "Banned": false
-    },
-    {
-      "username": "BANNED_USER",
-      "ID": "banned_device_id_example",
-      "Expiry": "",
-      "Banned": true
+  "config": {
+    "maintenance": false,
+    "silentCheck": true,
+    "timezone": "Asia/iran",
+    "broadcastEnabled": true,
+    "broadcastMessage": "🌄 Morning good",
+    "adminUrl": "https://t.me/grassmohammad",
+    "tgBotToken": "9290370367:AAG3srW5aFC0kG2X_5oNm4TgFLVc-x0EPbE",
+    "tgChatId": "8190327265"
+  },
+  "security": {
+    "packageName": "com.dpmods",
+    "killOnMismatch": false
+  },
+  "ui": {
+    "title": "رمز عبور(1234)",
+    "subtitle": "",
+    "loginBtn": "ورود",
+    "adminBtn": "مدیر تلگرام کلید",
+    "errorTitle": "Server Error",
+    "errorSub": "Cannot connect to authentication server.",
+    "enableParticles": true,
+    "particleColor1": "#ff00ea",
+    "particleColor2": "#0000ff",
+    "socials": {
+      "telegram": true,
+      "youtube": false,
+      "instagram": false
     }
-  ]
-}
+  },
+  "theme": {
+    "useCustom": true,
+    "background": "#ca272727",
+    "accent": "#ff00c948",
+    "text": "#ffffff",
+    "subText": "#aaaaaa"
+  },
+  "social_links": {
+    "telegram": "https://t.me/grassmohammad",
+    "youtube": "https://youtube.com/",
+    "instagram": "https://instagram.com/"
+  },
+  "promo": {
+    "enabled": false,
+    "text": "🛒 Morning",
+    "url": "https://t.me/grassmohammad"
+  },
+  "update": {
+    "available": false,
+    "force": false,
+    "version": "12.0.0",
+    "url": "https://example.com/update.apk"
+  },
+  "blacklist": [
+    "BANNED_DEVICE_ID_2",
+    "BANNED_DEVICE_ID_2"
+  ],
+  "keys": {
+    "VIP_GOLD": {
+      "type": "lifetime",
+      "interval": "1d",
+      "notify": true,
+      "toast": "🔐🕙"
+    },
+    "VIP_SILVER": {
+      "type": "lifetime",
+      "interval": "12h",
+      "notify": true,
+      "toast": "🥈🔐🕙"
+    },
+    "TRIAL_1HOUR": {
+      "type": "duration",
+      "value": "1h",
+      "interval": "everytime",
+      "notify": true,
+      "toast": "⏳🔐🕙"
+    },
+    "TRIAL_1DAY": {
+      "type": "duration",
+      "value": "1d",
+      "interval": "everytime",
+      "notify": true,
+      "toast": "📅🔐🕙"
+    },
+    "YOUTUBER_KEY": {
+      "type": "lifetime",
+      "devices": [
+        "DEVICE_ID_OF_YOUTUBER_1",
+        "DEVICE_ID_OF_YOUTUBER_2"
+      ],
+      "interval": "1w",
+      "notify": false,
+      "toast": "🔐🕙"
+    },
+    "RESELLER_PANEL": {
+      "type": "date",
+      "value": "2030-12-31",
+      "interval": "1d",
+      "notify": true,
+      "toast": "🔐🕙"
+    },
+    "WEEKLY_SUB": {
+      "type": "duration",
+      "value": "7d",
+      "interval": "6h",
+      "notify": true,
+      "toast": "🔐🕙"
+    },
+    "MONTHLY_SUB": {
+      "type": "duration",
+      "value": "30d",
+      "interval": "1d",
+      "notify": true,
+      "toast": "🔐🕙"
+    },
+    "1234": {
+      "type": "date",
+      "interval": "3000000d",
+      "notify": true,
+      "value": "2047-05-01",
+      "toast": "🪪ID",
+      "devices": [
+        "1e676b4a583054ed",
+        "TESTER_DEVICE_2"
+      ]
+    },
+    "ADMIN_ACCESS": {
+      "type": "lifetime",
+      "devices": [
+        "YOUR_PERSONAL_DEVICE_ID"
+      ],
+      "notify": false,
+      "toast": "🔐🕙"
+    },
+    "DPMods": {
+      "type": "duration",
+      "interval": "everytime",
+      "notify": true,
+      "value": "1h",
+      "toast": "🔐🕙"
+    },
+    "atul": {
+      "type": "date",
+      "interval": "everytime",
+      "notify": true,
+      "value": "2025-11-25",
+      "toast": "🔐🕙"
+    }
+  }
+    }
